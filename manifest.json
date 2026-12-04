@@ -5,11 +5,11 @@
    "righe": 17569
   },
   "safetygate": {
-   "report": 1126,
-   "ultimo": "2026-11-27"
+   "report": 1127,
+   "ultimo": "2026-12-04"
   }
  },
- "generato_il": "2026-12-03T19:58:01Z",
+ "generato_il": "2026-12-04T13:11:23Z",
  "marche": {
   "1jeep": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -1342,11 +1342,11 @@
    "sha256": "8c20564ea1b113534b785c8742cd0227f9ba3e4e3875cc1cc59a059006bc304f"
   },
   "genesis": {
-   "aggiornato_il": "2026-09-20T18:52:12Z",
-   "bytes": 16113,
-   "n": 20,
+   "aggiornato_il": "2026-12-04T13:11:23Z",
+   "bytes": 17415,
+   "n": 21,
    "nome": "Genesis",
-   "sha256": "6b558f08a9edb37388d547f9555353a54cc21f37e5d50bc1f24c00322697885d"
+   "sha256": "2f945bc5c257661fa88bc4bc53d603d516a7b845d6c7c09df31beca27d3607e9"
   },
   "gilera": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
