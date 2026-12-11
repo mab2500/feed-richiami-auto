@@ -5,11 +5,11 @@
    "righe": 17569
   },
   "safetygate": {
-   "report": 1127,
-   "ultimo": "2026-12-04"
+   "report": 1128,
+   "ultimo": "2026-12-11"
   }
  },
- "generato_il": "2026-12-10T20:00:06Z",
+ "generato_il": "2026-12-11T07:49:15Z",
  "marche": {
   "1jeep": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -747,11 +747,11 @@
    "sha256": "90beb6f207a95ea5cac529a535177a9c8d17871710c61d9f34f0ba576e89af9a"
   },
   "citroen": {
-   "aggiornato_il": "2026-11-27T12:56:33Z",
-   "bytes": 824657,
-   "n": 891,
+   "aggiornato_il": "2026-12-11T07:49:15Z",
+   "bytes": 826378,
+   "n": 892,
    "nome": "CITROEN",
-   "sha256": "3cd60d0b8df8cc655bba540fa1536ec96def5ed6cb6a7493345b777c02f2ddbb"
+   "sha256": "80ee6a405d7bde7a454cb2f75dce79118506b37fe147a98849552815e0231dfa"
   },
   "citroenc4": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
