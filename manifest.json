@@ -5,11 +5,11 @@
    "righe": 17569
   },
   "safetygate": {
-   "report": 1129,
-   "ultimo": "2026-12-18"
+   "report": 1130,
+   "ultimo": "2026-12-25"
   }
  },
- "generato_il": "2026-12-24T20:03:24Z",
+ "generato_il": "2026-12-25T12:57:36Z",
  "marche": {
   "1jeep": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -103,11 +103,11 @@
    "sha256": "35187c1836eadf8fb66734adbac9fda47a0468e2e685a2739e25e3eebe030535"
   },
   "alfaromeo": {
-   "aggiornato_il": "2026-09-27T07:51:43Z",
-   "bytes": 117850,
-   "n": 124,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 119406,
+   "n": 125,
    "nome": "Alfa Romeo",
-   "sha256": "268b94dbe919a39f817caaaac408cd38021a756fb48124e6da6eaf27a543eaa8"
+   "sha256": "c08bee260f9c1a2f2b7cb3bcc3d9d244d5463f2666a7594c076143ae82cb3091"
   },
   "alkokober": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -425,11 +425,11 @@
    "sha256": "cdf68ebf6998dc6dda25e88c5c7f37ebaacdd6b5f716df888899fda119f30d98"
   },
   "bmw": {
-   "aggiornato_il": "2026-09-28T19:10:31Z",
-   "bytes": 1126391,
-   "n": 1179,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 1128405,
+   "n": 1180,
    "nome": "Bmw",
-   "sha256": "bdad4f6decd0c0847eb944d967bebbab255e8328e0ff768479c2f3d001db59b5"
+   "sha256": "94200519f246a66cc0e8a2f92775410312e01aa07276445de73538bc19c28802"
   },
   "bockmannfahrzeugwerkegmbh": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -614,11 +614,11 @@
    "sha256": "5adb63849de65cec111b349c697eb437bef795d0387fa7eeaf3db85107741e20"
   },
   "cadillac": {
-   "aggiornato_il": "2026-09-28T19:10:31Z",
-   "bytes": 62329,
-   "n": 57,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 63521,
+   "n": 58,
    "nome": "Cadillac",
-   "sha256": "e4a31fea5e79dc9db87f3dca662e081e5bcb1c26435a9839e11b429eb198a175"
+   "sha256": "14073eea2bed06f17cf109b6e1dfd5ecd172ff5ceab79feb4b6acaf79b47edda"
   },
   "calnetooling": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -747,11 +747,11 @@
    "sha256": "90beb6f207a95ea5cac529a535177a9c8d17871710c61d9f34f0ba576e89af9a"
   },
   "citroen": {
-   "aggiornato_il": "2026-12-11T07:49:15Z",
-   "bytes": 826378,
-   "n": 892,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 827981,
+   "n": 893,
    "nome": "CITROEN",
-   "sha256": "80ee6a405d7bde7a454cb2f75dce79118506b37fe147a98849552815e0231dfa"
+   "sha256": "c7d8812299e93a6474cc20019bf1f36ae26152f53e45363ba8699bf8fec00703"
   },
   "citroenc4": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -1034,11 +1034,11 @@
    "sha256": "46e625bdd11c88a7ffd9da3be9d8b26d2a68a628a78dc7092493b02be8406f85"
   },
   "ds": {
-   "aggiornato_il": "2026-09-28T12:04:35Z",
-   "bytes": 182626,
-   "n": 100,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 183975,
+   "n": 101,
    "nome": "DS",
-   "sha256": "51f18ff6004a541d2a1a2c9d011c1ed8d90dc860a3a1e686d562c4ea0087a2f9"
+   "sha256": "d364b149c5e7147f03b7916b4715c610adfc4e82ae47eeee4e2fbb2dbcc8da9e"
   },
   "dunlop": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -1209,11 +1209,11 @@
    "sha256": "6c6252ef5ef93412a44abcf71f6bfb035aa00629c6100fdde08a07337ac4626e"
   },
   "fiat": {
-   "aggiornato_il": "2026-12-18T12:50:30Z",
-   "bytes": 321535,
-   "n": 356,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 322910,
+   "n": 357,
    "nome": "Fiat",
-   "sha256": "22a4d7caff969a5a269938baf3f426fa8c05f1e3262814abe2e81ff5462a88e0"
+   "sha256": "f150d7d77dcac8a3c9b737c01ded49f85a3fddd137ef165ac8bcc1fd7881b307"
   },
   "fiat500abarth": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -1272,11 +1272,11 @@
    "sha256": "3088c9c80ac9aa15a2ca5c9bf7e60c3d88d3e73c7eeb2d6fc8496c338c46374b"
   },
   "ford": {
-   "aggiornato_il": "2026-12-18T12:50:30Z",
-   "bytes": 1063118,
-   "n": 1281,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 1064504,
+   "n": 1282,
    "nome": "Ford",
-   "sha256": "463129d652ce883cc3426430374cf97869513b23d8b788932ec61c894254676f"
+   "sha256": "41dba0d36f77acf04403815c1e01acf0bc1328acce09cfd44d113b99f3953686"
   },
   "fruehauf": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -1881,11 +1881,11 @@
    "sha256": "757a28ad2ff04ef108af26aa581fc6f8adda39a15ae5c9d68cdf7e73bb300dfa"
   },
   "landrover": {
-   "aggiornato_il": "2026-10-16T11:46:58Z",
-   "bytes": 450072,
-   "n": 418,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 451327,
+   "n": 419,
    "nome": "Land Rover",
-   "sha256": "8cd16f1d28dae9f10603f24bc6a8216023cc30dd348e1a64ab066963b4c18802"
+   "sha256": "46d2c9cad7e1b1a3900decc9565f796bf6a964b26a905ff13149595a33d41423"
   },
   "laverda": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -2378,11 +2378,11 @@
    "sha256": "2599a4238b23f46339c016dd1549f45a958160e87135f603c2f7fc818468c9aa"
   },
   "opel": {
-   "aggiornato_il": "2026-12-18T12:50:30Z",
-   "bytes": 635412,
-   "n": 618,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 637107,
+   "n": 619,
    "nome": "Opel",
-   "sha256": "c2f4892db33edd7978f443a46ce812d9e66081dd6200a40380946773b00ea3af"
+   "sha256": "4d8709d489962d41ef8a8a7eea2d81092be74fb68c9efd669852693caa5fc2d6"
   },
   "opelcorsa": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -2448,11 +2448,11 @@
    "sha256": "7b4667b2aa87e507934be601c50769bb25157b228720cde0327953281558bb2b"
   },
   "peugeot": {
-   "aggiornato_il": "2026-12-18T12:50:30Z",
-   "bytes": 903838,
-   "n": 951,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 905451,
+   "n": 952,
    "nome": "Peugeot",
-   "sha256": "34e8e5e57bc373484c48ae75c8a0683fe836b7cd8f5c7fbd83275529ca89b503"
+   "sha256": "f19082745bbc024025f34340587aaf8448fe9bc82464d48493d0ad8a911bdee3"
   },
   "peugeotcitroends": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -2518,11 +2518,11 @@
    "sha256": "dd48da79f8e8ccc830b805766b4bbe686c17cc0218b17e89efb79a0a0d161f21"
   },
   "porsche": {
-   "aggiornato_il": "2026-11-20T12:48:10Z",
-   "bytes": 267443,
-   "n": 265,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 268772,
+   "n": 266,
    "nome": "Porsche",
-   "sha256": "f288ce3a4762911528650c7c321d213aa9f1237c59d3747ee18ba0f0f8f136c2"
+   "sha256": "2ad3f9514c5a26255de6d1d95bdf19f98b2ce2d656be6d2a82975ca965be96f1"
   },
   "posilock": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -2637,11 +2637,11 @@
    "sha256": "3fbb1cea924dc205793214ddd10a6ac3850fc50c53835faaea1c75a13282afe6"
   },
   "renault": {
-   "aggiornato_il": "2026-10-16T11:46:58Z",
-   "bytes": 369956,
-   "n": 393,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 371196,
+   "n": 394,
    "nome": "Renault",
-   "sha256": "2ad0a4148856102d1af170d1a8c1752cb09a9ec097973c022faca7943ec2585d"
+   "sha256": "b693701d970601896e5df6d8ca82c88235254b6651bf7f02638b3506d5abc1ff"
   },
   "renaulttrucks": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
@@ -3148,11 +3148,11 @@
    "sha256": "e74c3b1d752aa34c397a71cfa9a05c5203cca45ddc0e2938388ef6f2fbeb6861"
   },
   "toyota": {
-   "aggiornato_il": "2026-11-27T12:56:33Z",
-   "bytes": 758239,
-   "n": 766,
+   "aggiornato_il": "2026-12-25T12:57:36Z",
+   "bytes": 759698,
+   "n": 767,
    "nome": "Toyota",
-   "sha256": "00cf25ddf6740cb7b9ef9e3eda6de78a888b1e1ee574b4784d84fac0c69bf5ed"
+   "sha256": "75d83857171c9319f744ff533f02410f9c86bebfd97687fa7df6e9fd5c4a4a20"
   },
   "toyotalexus": {
    "aggiornato_il": "2026-09-12T16:35:31Z",
